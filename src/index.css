@@ -1,0 +1,27 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,500;0,600;0,700;0,800&family=Oswald:wght@400;500;600;700&display=swap");
+@import "tailwindcss";
+
+@theme {
+  --color-cyan: #03c1cf;
+  --color-orchid: #be61b9;
+  --color-purple: #301d55;
+  --color-navy: #161721;
+  --font-display: "Oswald", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Montserrat", ui-sans-serif, system-ui, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: #161721;
+  color: #ffffff;
+  font-family: var(--font-sans);
+}
+
+::selection {
+  background: #03c1cf;
+  color: #161721;
+}
