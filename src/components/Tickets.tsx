@@ -13,25 +13,33 @@ export function Tickets() {
           {tickets.map((ticket) => (
             <article
               key={ticket.name}
-              className={`flex flex-col border p-8 ${
+              className={`flex flex-col overflow-hidden border ${
                 ticket.featured
                   ? 'border-cyan bg-purple shadow-[0_0_40px_rgba(3,193,207,0.18)]'
                   : 'border-white/10 bg-navy'
               }`}
             >
-              <h3 className="font-display text-3xl uppercase tracking-wide">{ticket.name}</h3>
-              <p className="mt-2 font-display text-5xl text-cyan">{ticket.price}</p>
-              <p className="mt-6 flex-1 text-sm leading-7 text-white/70">{ticket.text}</p>
-              <a
-                href="#contacto"
-                className={`mt-8 inline-block px-6 py-3 text-center text-xs font-bold uppercase tracking-[0.18em] transition ${
-                  ticket.featured
-                    ? 'bg-cyan text-navy hover:bg-white'
-                    : 'border border-orchid text-orchid hover:bg-orchid hover:text-white'
-                }`}
-              >
-                Reservar
-              </a>
+              <img
+                src={ticket.image}
+                alt={ticket.alt}
+                className="h-48 w-full object-cover"
+                loading="lazy"
+              />
+              <div className="flex flex-1 flex-col p-8">
+                <h3 className="font-display text-3xl uppercase tracking-wide">{ticket.name}</h3>
+                <p className="mt-2 font-display text-5xl text-cyan">{ticket.price}</p>
+                <p className="mt-6 flex-1 text-sm leading-7 text-white/70">{ticket.text}</p>
+                <a
+                  href="#contacto"
+                  className={`mt-8 inline-block px-6 py-3 text-center text-xs font-bold uppercase tracking-[0.18em] transition ${
+                    ticket.featured
+                      ? 'bg-cyan text-navy hover:bg-white'
+                      : 'border border-orchid text-orchid hover:bg-orchid hover:text-white'
+                  }`}
+                >
+                  Reservar
+                </a>
+              </div>
             </article>
           ))}
         </div>

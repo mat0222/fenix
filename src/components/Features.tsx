@@ -12,7 +12,12 @@ export function Features() {
         <div className="mt-12 grid gap-6 md:grid-cols-3">
           {features.map((feature) => (
             <article key={feature.title} className="overflow-hidden bg-navy">
-              <img src={feature.image} alt="" className="h-48 w-full object-cover" />
+              <img
+                src={feature.image}
+                alt={feature.alt}
+                className="h-48 w-full object-cover"
+                loading="lazy"
+              />
               <div className="p-6">
                 <h3 className="font-display text-2xl uppercase tracking-wide text-cyan">{feature.title}</h3>
                 <p className="mt-3 text-sm leading-7 text-white/70">{feature.text}</p>
@@ -24,7 +29,12 @@ export function Features() {
         <div className="mt-16 grid gap-10 lg:grid-cols-2">
           {extraFeatures.map((feature) => (
             <article key={feature.title} className="grid overflow-hidden bg-navy sm:grid-cols-2">
-              <img src={feature.image} alt="" className="h-56 w-full object-cover sm:h-full" />
+              <img
+                src={feature.image}
+                alt={feature.alt}
+                className="h-56 w-full object-cover sm:h-full"
+                loading="lazy"
+              />
               <div className="flex flex-col justify-center p-8">
                 <h3 className="font-display text-3xl uppercase tracking-wide text-white">{feature.title}</h3>
                 <p className="mt-4 text-sm leading-7 text-white/70">{feature.text}</p>

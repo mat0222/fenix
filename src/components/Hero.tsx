@@ -2,8 +2,8 @@ export function Hero() {
   return (
     <section id="inicio" className="relative min-h-screen overflow-hidden">
       <img
-        src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=2000&q=80"
-        alt="Multitud en un festival de música de noche"
+        src="/images/hero-festival.jpg"
+        alt="Multitud en el festival Fénix, con láseres cian y magenta en el desierto de Nevada"
         className="absolute inset-0 h-full w-full object-cover"
       />
       <div className="absolute inset-0 bg-gradient-to-b from-navy/70 via-purple/55 to-navy" />

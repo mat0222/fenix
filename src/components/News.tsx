@@ -12,8 +12,9 @@ export function News() {
             <article key={item.title} className="group overflow-hidden bg-purple">
               <img
                 src={item.image}
-                alt=""
+                alt={item.alt}
                 className="h-44 w-full object-cover transition duration-500 group-hover:scale-105"
+                loading="lazy"
               />
               <div className="p-5">
                 <p className="text-xs font-bold uppercase tracking-[0.2em] text-cyan">{item.tag}</p>

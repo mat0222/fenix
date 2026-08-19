@@ -15,7 +15,11 @@ export function Lineup() {
 
         <div className="mt-12 grid items-center gap-10 lg:grid-cols-2">
           <div className="relative">
-            <img src={artist.image} alt={artist.name} className="h-[480px] w-full object-cover" />
+            <img
+              src={artist.image}
+              alt={`${artist.name} en el escenario`}
+              className="h-[480px] w-full object-cover object-top"
+            />
             <span className="absolute left-4 top-4 bg-cyan px-3 py-1 font-display text-xl text-navy">
               {String(index + 1).padStart(2, '0')}
             </span>

@@ -30,6 +30,13 @@ export function Contact() {
               <p className="text-white/80">hola@fenix.party</p>
             </div>
           </div>
+
+          <img
+            src="/images/contact-desert.jpg"
+            alt="Black Rock Desert de noche, con el festival iluminado en el horizonte"
+            className="mt-10 h-56 w-full object-cover"
+            loading="lazy"
+          />
         </div>
 
         <form onSubmit={handleSubmit} className="space-y-4 bg-navy p-8">

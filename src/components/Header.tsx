@@ -10,8 +10,8 @@ export function Header() {
         <a href="#inicio" className="flex items-center gap-3">
           <img
             src="/fenix-logo.png"
-            alt="Fénix"
-            className="h-10 w-10 rounded-lg ring-1 ring-cyan/40"
+            alt="Logo de Fénix"
+            className="h-10 w-10 rounded-lg object-cover ring-1 ring-cyan/40"
           />
           <span className="font-display text-2xl tracking-[0.28em] text-white">FÉNIX</span>
         </a>

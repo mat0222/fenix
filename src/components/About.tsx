@@ -5,8 +5,8 @@ export function About() {
         <div className="relative">
           <div className="absolute -left-3 -top-3 h-full w-full border border-cyan/40" />
           <img
-            src="https://images.unsplash.com/photo-1571266028243-d220c9c3b31f?auto=format&fit=crop&w=1200&q=80"
-            alt="DJ en consola durante la fiesta"
+            src="/images/about-dj.jpg"
+            alt="DJ en el escenario principal de Fénix, con láseres y pantallas LED"
             className="relative z-10 h-[420px] w-full object-cover"
           />
         </div>
